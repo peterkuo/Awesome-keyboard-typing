@@ -1,21 +1,22 @@
-## Webapp general 
-   * Test http://play.typeracer.com/   
+## Webapp general
+   * Test http://play.typeracer.com/
    * Test https://www.keyhero.com/
    * Test https://keyboardtester.click/keyboard_typing_test.php
-   * Test https://typinghq.com/ 
-   * Test https://typenconquer.io/ 
-   * Test https://typetest.io/ 
-   * Test https://typing-speed-test.aoeu.eu/  
+   * Test https://typinghq.com/
+   * Test https://typenconquer.io/
+   * Test https://typetest.io/
+   * Test https://typing-speed-test.aoeu.eu/
    * Test https://monkeytype.com/
    * Tutorial https://keytopia.org/
    * Practice https://typingmentor.com/lessons/right-hand
    * Test https://smart-type.com/
    * Test https://keyrace.tooleek.com/en/
    * Test https://fastfingerrace.com/en
+   * Practice https://peterkuo.github.io/typing-studio/ - [Typing Studio](https://github.com/peterkuo/typing-studio): free, ad-free, offline single-file touch-typing & language tutor (15 keyboards × 15 UI languages, MIT)
 
 ## Webapp code
-   * Test http://www.speedcoder.net/  
-   * Tutorial https://typing.io/lessons    
+   * Test http://www.speedcoder.net/
+   * Tutorial https://typing.io/lessons
    * Tutorial https://wwwtyro.github.io/keyzen/
    * Practice https://haxxorwpm.0s.is
 
